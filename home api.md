@@ -1,8 +1,6 @@
-# home API
-
 Server documentation: [https://docs.tak.gov/api/takserver#tag/home-api](https://docs.tak.gov/api/takserver#tag/home-api)
 
-## API wrappers
+# API wrappers
 
 - `server.isAdmin()`
 

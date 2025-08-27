@@ -1,8 +1,6 @@
-# file-user-account-management API
-
 Server documentation: [https://docs.tak.gov/api/takserver#tag/file-user-account-management-api](https://docs.tak.gov/api/takserver#tag/file-user-account-management-api)
 
-## API wrappers
+# API wrappers
 
 - `server.createOrUpdateFileUser(username,password,grouplistBoth,grouplistIn,grouplistOut)`
 
@@ -16,7 +14,7 @@ Server documentation: [https://docs.tak.gov/api/takserver#tag/file-user-account-
 
   Returns all users on the server.
 
-## Helper functions
+# Helper functions
 
 - `server.userExists(user)`
 

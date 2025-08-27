@@ -1,8 +1,6 @@
-# mission API
-
 Server documentation: [https://docs.tak.gov/api/takserver#tag/mission-api](https://docs.tak.gov/api/takserver#tag/mission-api)
 
-## API wrappers
+# API wrappers
 
 - `getMission(name)`
 
