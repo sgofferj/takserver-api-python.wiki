@@ -1,9 +1,5 @@
 Helper module for talking to the (tak.gov) TAK server API.
 
-&copy;2025 Stefan Gofferje
-
-License: GPL V3
-
 > [!CAUTION]
 > This is not for production! I am still working on the library on a daily basis and things can change.
 > However, I have tested all functions before pushing to GitHub, so they _should_ work.
