@@ -1,0 +1,1 @@
+takserver-api-python - &copy;2025 Stefan Gofferje - License: GPL V3
