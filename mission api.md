@@ -2,42 +2,42 @@ Server documentation: [https://docs.tak.gov/api/takserver#tag/mission-api](https
 
 # API wrappers
 
-- `getMission(name)`
+## `getMission(name)`
 
-  Returns the full mission with name `name`
+Returns the full mission with name `name`
 
-- `getMissionRole(name)`
+## `getMissionRole(name)`
 
-  Returns the role of the certificate user in the mission `name`
+Returns the role of the certificate user in the mission `name`
 
-- `getMissionSubscriptions(name)`
+## `getMissionSubscriptions(name)`
 
-  Returns all subscriptions for mission `name`
+Returns all subscriptions for mission `name`
 
-- `getMissionSubscriptionRoles(name)`
+## `getMissionSubscriptionRoles(name)`
 
-  Returns all roles for users subscribed to mission `name`
+Returns all roles for users subscribed to mission `name`
 
-- `createMission(name, creatorUid, group="", defaultrole="", classification="")`
+## `createMission(name, creatorUid, group="", defaultrole="", classification="")`
 
-  Creates a mission. You will want to save the token in the returned data for further use.
+Creates a mission. You will want to save the token in the returned data for further use.
 
-- `createMissionSubscription(name, uid, topic="", password="", secago="", start="", end="")`
+## `createMissionSubscription(name, uid, topic="", password="", secago="", start="", end="")`
 
-  Creates a mission subscription. You will want to save the token in the returned data for further use.
+Creates a mission subscription. You will want to save the token in the returned data for further use.
 
-- `setMissionRole(name, clientUid, userName, role, token)`
+## `setMissionRole(name, clientUid, userName, role, token)`
 
-  Sets the role for a user in mission `name`. Possible roles are: `"MISSION_OWNER"`, `"MISSION_SUBSCRIBER"`, `"MISSION_READONLY_SUBSCRIBER"`
+Sets the role for a user in mission `name`. Possible roles are: `"MISSION_OWNER"`, `"MISSION_SUBSCRIBER"`, `"MISSION_READONLY_SUBSCRIBER"`
 
-- `addMissionContent(name, uids, creatorUid, token)`
+## `addMissionContent(name, uids, creatorUid, token)`
 
-  Adds uids to a mission. uids is a list (`[]`) of UIDs of CoTs sent to the server before the addMissionContent call. Those CoTs must be sent
-  to a stream input which has archiving enabled and they must contain the attribute `<marti><dest mission="missionname"></marti>` in the detail attribute.
+Adds uids to a mission. uids is a list (`[]`) of UIDs of CoTs sent to the server before the addMissionContent call. Those CoTs must be sent
+to a stream input which has archiving enabled and they must contain the attribute `<marti><dest mission="missionname"></marti>` in the detail attribute.
 
 > [!NOTE]
 > Hashes will be implemented later. It's on my list.<br>
 
-- `removeMissionContent(name, uid, creatorUid, token)`
+## `removeMissionContent(name, uid, creatorUid, token)`
 
-  Removes object `uid` from mission `name`
+Removes object `uid` from mission `name`
