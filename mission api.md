@@ -16,7 +16,7 @@ Returns the role of the certificate user in the mission `name`
 
 ## `getMissionSubscriptions()`
 
-**Usage:** `getMissionSubscriptions()`
+**Usage:** `getMissionSubscriptions(name)`
 
 Returns all subscriptions for mission `name`
 
